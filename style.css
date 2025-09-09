@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 10px 50px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #ff6600;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar ul li {
+  display: inline;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar img {
+  height: 50px;
+  width: 70px;
+}
+
+
+/* Product Section */
+.products {
+  display: flex;
+
+  gap: 50px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 250px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 10px;
+}
+
+.card-content h3 {
+  margin: 0px;
+  font-size: 10px;
+  text-align: center;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 0 10px;
+  text-align: center;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  background: #ff6600;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 3px;
+  margin-top: 10px;
+  font-weight: bold;
+  width: 210px;
+}
+
+.btn:hover {
+  background: #e55a00;
+}
+
+/* footer*/
